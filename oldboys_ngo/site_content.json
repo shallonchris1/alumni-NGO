@@ -1,0 +1,254 @@
+{
+    "site_text": {
+        "hero_badge": "The Rebuild Campaign is Live",
+        "hero_title": "Rebuilding Our Alma Mater, Together.",
+        "hero_description": "Sciencesem Old boys association is uniting alumni worldwide to rebuild our beloved school — one classroom, one lab, one dream at a time.",
+        "hero_donate_btn": "Donate Now",
+        "hero_vision_btn": "See Our Vision",
+        "hero_funded": "Funded",
+        "hero_alumni": "Alumni",
+        "hero_classrooms": "Classrooms",
+        "hero_card_title": "Every Alumni Counts",
+        "hero_card_text": "Your contribution — big or small — rebuilds the future of Sciencesem.",
+        "contact_address": "Sciencesem Old boys, P.O.BOX, 127 Anara, Isiala Mbano L.G.A, Imo state Nigeria.",
+        "contact_email_general": "alumni@sciencesemoldboys.org",
+        "contact_email_rebuild": "alumni@sciencesemoldboys.org",
+        "footer_tagline": "Rebuilding for the next generation. Established 1958."
+    },
+    "donation": {
+        "paypal_email": "alumni@sciencesemoldboys.org",
+        "bank_name": "Ecobank",
+        "account_name": "Sciencesem Old boys association",
+        "account_number": "4120063728"
+    },
+    "projects": {
+        "video_url": "",
+        "cards": {
+            "old_science_lab": {
+                "description": "Built 1968",
+                "features": [
+                    "Cracked walls",
+                    "no ventilation",
+                    "Unsafe wiring"
+                ],
+                "status": "Urgent replacement",
+                "status_type": "warning",
+                "title": "Old Science Laboratory",
+                "subtitle": "Built 1968",
+                "image": "uploads/project-images/card-old_science_lab-f2ab51d1.png",
+                "full_image": "uploads/project-images/card-old_science_lab-f2ab51d1.png",
+                "badge": "old",
+                "icon": "bi-flask"
+            },
+            "new_science_lab": {
+                "description": "Modern science facilities",
+                "features": [
+                    "Four laboratories",
+                    "Fume hoods",
+                    "Smart boards"
+                ],
+                "status": "",
+                "status_type": "success",
+                "title": "New Science Laboratory",
+                "subtitle": "Modern Design",
+                "image": "https://images.unsplash.com/photo-1571260899304-425eee4c7efc?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+                "full_image": "https://images.unsplash.com/photo-1571260899304-425eee4c7efc?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+                "badge": "new",
+                "icon": "bi-flask"
+            },
+            "old_dining_hall": {
+                "description": "Built 1970",
+                "features": [
+                    "Insufficient seating",
+                    "Poor kitchen facilities",
+                    "Dilapidated roof"
+                ],
+                "status": "Critical renovation needed",
+                "status_type": "danger",
+                "title": "Old Dining Hall",
+                "subtitle": "Built 1970",
+                "image": "https://images.unsplash.com/photo-1558005136-4b6b9b9b9b9b?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+                "full_image": "https://images.unsplash.com/photo-1558005136-4b6b9b9b9b9b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+                "badge": "old",
+                "icon": "bi-egg-fried"
+            },
+            "new_dining_hall": {
+                "description": "500+ seating capacity and professional kitchen",
+                "features": [
+                    "500+ seats",
+                    "Professional kitchen",
+                    "Natural lighting"
+                ],
+                "status": "",
+                "status_type": "success",
+                "title": "New Dining Hall",
+                "subtitle": "500+ Seating Capacity",
+                "image": "https://images.unsplash.com/photo-1585421514280-2c9c1c04c7d1?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+                "full_image": "https://images.unsplash.com/photo-1585421514280-2c9c1c04c7d1?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+                "badge": "new",
+                "icon": "bi-egg-fried"
+            },
+            "old_library": {
+                "description": "Built 1968",
+                "features": [
+                    "Limited books",
+                    "No digital resources",
+                    "Poor lighting"
+                ],
+                "status": "Needs renovation",
+                "status_type": "danger",
+                "title": "Old Library",
+                "subtitle": "Built 1968",
+                "image": "https://images.unsplash.com/photo-1521587760476-6c12a4b040da?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+                "full_image": "https://images.unsplash.com/photo-1521587760476-6c12a4b040da?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+                "badge": "old",
+                "icon": "bi-book"
+            },
+            "new_library": {
+                "description": "Modern digital learning center",
+                "features": [
+                    "Expanded book collection",
+                    "Digital learning center",
+                    "Comfortable reading areas"
+                ],
+                "status": "",
+                "status_type": "success",
+                "title": "New Library",
+                "subtitle": "Modern Digital Learning Center",
+                "image": "https://images.unsplash.com/photo-1521587760476-6c12a4b040da?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+                "full_image": "https://images.unsplash.com/photo-1521587760476-6c12a4b040da?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+                "badge": "new",
+                "icon": "bi-book"
+            },
+            "old_sports_field": {
+                "description": "Built 1975",
+                "features": [
+                    "Uneven field",
+                    "No changing rooms",
+                    "Limited equipment"
+                ],
+                "status": "Needs an upgrade",
+                "status_type": "danger",
+                "title": "Old Sports Field",
+                "subtitle": "Built 1975",
+                "image": "https://images.unsplash.com/photo-1534430480872-3498386e7856?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+                "full_image": "https://images.unsplash.com/photo-1534430480872-3498386e7856?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+                "badge": "old",
+                "icon": "bi-trophy"
+            },
+            "new_sports_complex": {
+                "description": "Multi-purpose facilities",
+                "features": [
+                    "Football pitch",
+                    "Sports courts",
+                    "Rooms and equipment"
+                ],
+                "status": "",
+                "status_type": "success",
+                "title": "New Sports Complex",
+                "subtitle": "Multi-purpose Facilities",
+                "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+                "full_image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+                "badge": "new",
+                "icon": "bi-trophy"
+            }
+        },
+        "gallery": {
+            "old_science_lab": {
+                "image": "https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+                "full_image": "https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+                "title": "Old Science Lab",
+                "caption": "Built 1965 · Needs replacement"
+            },
+            "old_dining_hall": {
+                "image": "https://images.unsplash.com/photo-1558005136-4b6b9b9b9b9b?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+                "full_image": "https://images.unsplash.com/photo-1558005136-4b6b9b9b9b9b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+                "title": "Old Dining Hall",
+                "caption": "Built 1970"
+            },
+            "old_library": {
+                "image": "https://images.unsplash.com/photo-1521587760476-6c12a4b040da?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+                "full_image": "https://images.unsplash.com/photo-1521587760476-6c12a4b040da?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+                "title": "Old Library",
+                "caption": "Built 1968"
+            },
+            "old_sports_field": {
+                "image": "https://images.unsplash.com/photo-1534430480872-3498386e7856?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+                "full_image": "https://images.unsplash.com/photo-1534430480872-3498386e7856?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+                "title": "Old Sports Field",
+                "caption": "Built 1975"
+            },
+            "old_classroom_block": {
+                "image": "https://images.unsplash.com/photo-1585421514280-2c9c1c04c7d1?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+                "full_image": "https://images.unsplash.com/photo-1585421514280-2c9c1c04c7d1?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+                "title": "Old Classroom Block",
+                "caption": "Built 1960 · Deteriorating"
+            },
+            "old_admin_block": {
+                "image": "https://images.unsplash.com/photo-1571260899304-425eee4c7efc?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+                "full_image": "https://images.unsplash.com/photo-1571260899304-425eee4c7efc?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+                "title": "Old Administration Block",
+                "caption": "Built 1963 · Needs renovation"
+            },
+            "old_assembly_hall": {
+                "image": "https://images.unsplash.com/photo-1558005136-4b6b9b9b9b9b?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+                "full_image": "https://images.unsplash.com/photo-1558005136-4b6b9b9b9b9b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+                "title": "Old Assembly Hall",
+                "caption": "Built 1965 · Insufficient seating"
+            },
+            "old_computer_lab": {
+                "image": "https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+                "full_image": "https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+                "title": "Old Computer Lab",
+                "caption": "Built 1985 · Outdated equipment"
+            }
+        },
+        "video_title": "Project Progress",
+        "timeline": [
+            {
+                "title": "Phase 1: Emergency Repairs",
+                "description": "Roof replacement, electrical rewiring, structural reinforcement",
+                "status": "Not Started",
+                "status_type": "not-started",
+                "image": ""
+            },
+            {
+                "title": "Phase 2: New Classrooms",
+                "description": "12 modern classrooms with smart technology and AC",
+                "status": "Not Started",
+                "status_type": "not-started",
+                "image": ""
+            },
+            {
+                "title": "Phase 3: Science Laboratory",
+                "description": "State-of-the-art science lab complex with modern equipment",
+                "status": "Not Started",
+                "status_type": "not-started",
+                "image": ""
+            },
+            {
+                "title": "Phase 4: Dining Hall & Kitchen",
+                "description": "Modern dining facility with professional kitchen and 500+ seating",
+                "status": "Not Started",
+                "status_type": "not-started",
+                "image": ""
+            },
+            {
+                "title": "Phase 5: Library & Sports Complex",
+                "description": "Modern library with digital resources and multi-purpose sports facilities",
+                "status": "Not Started",
+                "status_type": "not-started",
+                "image": ""
+            },
+            {
+                "title": "Phase 6: Grand Opening",
+                "description": "Official inauguration of the new campus facilities",
+                "status": "Not Started",
+                "status_type": "not-started",
+                "image": ""
+            }
+        ],
+        "timeline_title": "",
+        "timeline_description": ""
+    }
+}
